@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#AARADHYA",
+    "########S",
+    "######V#H",
+    "#SMRITI#W",
+    "####N#R#I",
+    "##K#DRAIN",
+    "##H#I#T#I",
+    "BHARAT###",
+    "##N#N####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "AARADHYA",
+      "clue": "___ Bachchan performs at school celebration",
+      "topic": "entertainment",
+      "source": {
+        "title": "Abhishek Bachchan, Aishwarya Rai's daughter Aaradhya dances to Rajesh Khanna's Jai Jai Shiv Shankar at school annual day; video goes viral",
+        "url": "https://www.moneycontrol.com/entertainment/abhishek-bachchan-aishwarya-rai-s-daughter-aaradhya-dances-to-rajesh-khanna-s-jai-jai-shiv-shankar-at-school-annual-day-video-goes-viral-article-14111660.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ASHWINI",
+      "clue": "Minister ___ Vaishnaw described overnight travel plans in Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Railways Minister Ashwini Vaishnaw says Vande Bharat Sleeper trains will be manufactured in large numbers in country",
+        "url": "https://newsonair.gov.in/railways-minister-ashwini-vaishnaw-says-vande-bharat-sleeper-trains-will-be-manufactured-in-large-numbers-in-country/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "VIRAT",
+      "clue": "Another fifty would draw her level with ___ Kohli on 39 such scores",
+      "topic": "sports",
+      "source": {
+        "title": "'May You Score Atleast 78': Javed Akhtar's Special Wish For Smriti Mandhana Ahead Of South Africa T20Is",
+        "url": "https://www.outlookindia.com/sports/cricket/javed-akhtar-smriti-mandhana-wish-south-africa-t20i-series-5000-runs-milestone",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "SMRITI",
+      "clue": "Javed Akhtar backs ___ Mandhana before Africa series",
+      "topic": "sports",
+      "source": {
+        "title": "'May You Score Atleast 78': Javed Akhtar's Special Wish For Smriti Mandhana Ahead Of South Africa T20Is",
+        "url": "https://www.outlookindia.com/sports/cricket/javed-akhtar-smriti-mandhana-wish-south-africa-t20i-series-5000-runs-milestone",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "INDIAN",
+      "clue": "World Rapid chess tournament draws ___ players",
+      "topic": "sports",
+      "source": {
+        "title": "World Rapid Championship 2026: Indians in action in Open & Women's Category; Top seeds, ratings & schedule",
+        "url": "https://indianexpress.com/article/sports/chess/world-rapid-championship-2026-indian-players-schedule-seeds-11021181/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "KHAN",
+      "clue": "Editors also shortened a fight featuring Suhana ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan’s King gets 8 cuts: Durga Puja scene deleted, Suhana’s fight sequence trimmed",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-8-cuts-durga-puja-scene-deleted-shah-rukh-khan-suhana-khan-fight-scene-trimmed-11021947/lite/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "DRAIN",
+      "clue": "Officials sent pumps to ___ flooded areas after the storms",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Landslides triggered by heavy rains kill 17 in northern Ecuador",
+        "url": "https://newsonair.gov.in/landslides-triggered-by-heavy-rains-kill-17-in-northern-ecuador/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "BHARAT",
+      "clue": "Vande ___ sleeper trains set for larger production run",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Railways Minister Ashwini Vaishnaw says Vande Bharat Sleeper trains will be manufactured in large numbers in country",
+        "url": "https://newsonair.gov.in/railways-minister-ashwini-vaishnaw-says-vande-bharat-sleeper-trains-will-be-manufactured-in-large-numbers-in-country/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "4A",
+          "guess": "SMRITI"
+        },
+        {
+          "word": "5D",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "BHARAT"
+        },
+        {
+          "word": "1A",
+          "guess": "AARADHYA"
+        },
+        {
+          "word": "7A",
+          "guess": "DRAWS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SMRITI"
+        },
+        {
+          "word": "5D",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "BHARAT"
+        },
+        {
+          "word": "6D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "1A",
+          "guess": "AARADHYA"
+        },
+        {
+          "word": "7A",
+          "guess": "DANCE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DRAIN"
+        },
+        {
+          "word": "2D",
+          "guess": "ASHWINI"
+        },
+        {
+          "word": "4A",
+          "guess": "SMRITI"
+        },
+        {
+          "word": "5D",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "BHARAT"
+        },
+        {
+          "word": "1A",
+          "guess": "AARADHYA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

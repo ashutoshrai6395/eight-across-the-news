@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#S#######",
+    "#A#FRANCE",
+    "#R##A##O#",
+    "#A##N##U#",
+    "#HUMAYUN#",
+    "T###U##T#",
+    "EIGHT####",
+    "S########",
+    "TELUGU###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "SARAH",
+      "clue": "Ambassador ___ MacIntosh questioned the evidence at the UN",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK, France refuse to back US military action against Cuba",
+        "url": "https://newsonair.gov.in/uk-france-refuse-to-back-us-military-action-against-cuba/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "FRANCE",
+      "clue": "Britain and ___ decline to back US strikes on Cuba",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK, France refuse to back US military action against Cuba",
+        "url": "https://newsonair.gov.in/uk-france-refuse-to-back-us-military-action-against-cuba/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "RANAUT",
+      "clue": "Kangana ___ and Madhavan reunite for thriller Circle",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kangana Ranaut, R. Madhavan's Circle locks January 2027 release date, first poster unveiled",
+        "url": "https://www.moneycontrol.com/entertainment/kangana-ranaut-r-madhavan-s-circle-locks-january-2027-release-date-first-poster-unveiled-article-14113634.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "COUNT",
+      "clue": "Minister Scindia put the 5G subscriber ___ at 50 crore",
+      "topic": "current_affairs",
+      "source": {
+        "title": "4G connectivity reaches 99% of villages across India: Communications Minister",
+        "url": "https://newsonair.gov.in/4g-connectivity-reaches-99-of-villages-across-india-communications-minister/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "HUMAYUN",
+      "clue": "Neetu Kapoor and ___ Saeed hear Rahat perform in Dubai",
+      "topic": "entertainment",
+      "source": {
+        "title": "Neetu Kapoor, Humayun Saeed enjoy Rahat Fateh Ali Khan performance in Dubai: ‘Sublime’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/neetu-kapoor-humayun-saeed-enjoy-rahat-fateh-ali-khan-performance-in-dubai-11026548/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "TEST",
+      "clue": "Former England captain picks Vaibhav for entertaining ___ XI",
+      "topic": "sports",
+      "source": {
+        "title": "Vaibhav Sooryavanshi In Test Cricket! Former England Captain Picks Uncapped Indian In Most Entertaining Red-Ball XI",
+        "url": "https://www.outlookindia.com/sports/cricket/vaibhav-sooryavanshi-nasser-hussain-kerry-okeeffe-bums-on-seats-test-xi-2026",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "EIGHT",
+      "clue": "___ illegal deliveries helped swell the tally against Hamirpur",
+      "topic": "sports",
+      "source": {
+        "title": "66 Runs In One Over! Himachal's Namhey Mittal Stuns With Explosive U14 Batting Feat",
+        "url": "https://www.outlookindia.com/sports/cricket/namhey-mittal-66-runs-single-over-solan-vs-hamirpur-himachal-hpca-under-14-inter-district-tournament",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "TELUGU",
+      "clue": "The January 29 release will screen in Hindi, Tamil and ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kangana Ranaut, R. Madhavan's Circle locks January 2027 release date, first poster unveiled",
+        "url": "https://www.moneycontrol.com/entertainment/kangana-ranaut-r-madhavan-s-circle-locks-january-2027-release-date-first-poster-unveiled-article-14113634.html",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "HUMAYUN"
+        },
+        {
+          "word": "2A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "3D",
+          "guess": "RANAUT"
+        },
+        {
+          "word": "6D",
+          "guess": "TEST"
+        },
+        {
+          "word": "7A",
+          "guess": "EIGHT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "HUMAYUN"
+        },
+        {
+          "word": "2A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "3D",
+          "guess": "RANAUT"
+        },
+        {
+          "word": "6D",
+          "guess": "TEST"
+        },
+        {
+          "word": "8A",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "HUMAYUN"
+        },
+        {
+          "word": "4D",
+          "guess": "COUNT"
+        },
+        {
+          "word": "2A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "3D",
+          "guess": "RANAUT"
+        },
+        {
+          "word": "1D",
+          "guess": "SARAH"
+        },
+        {
+          "word": "6D",
+          "guess": "TEST"
+        },
+        {
+          "word": "8A",
+          "guess": "TOWERS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eight Across the News</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#172e32;font:16px/1.4 system-ui}
+main{max-width:1000px;margin:auto;padding:24px}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-top:5px solid;padding:14px 0;border-bottom:1px solid} h1{font: bold clamp(26px,4vw,43px) Georgia;letter-spacing:-1px;margin:0}
+label,b,h2{font:bold 12px system-ui;text-transform:uppercase;letter-spacing:1.5px}button,select{font:inherit;cursor:pointer;border:1px solid #859799;border-radius:4px;padding:9px 13px;background:transparent;color:inherit}
+article{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:24px 0}
+#grid{display:grid;grid-template-columns:repeat(9,1fr);gap:1px;background:#172e32;padding:2px}
+#grid div{position:relative;aspect-ratio:1}small{position:absolute;top:0;left:2px;pointer-events:none;font:bold 11px system-ui}
+input{width:100%;height:100%;position:absolute;inset:0;background:white;border:0;text-align:center;padding:4px 0 0;font:bold clamp(17px,4vw,24px) Georgia;color:#162f38;border-radius:0}
+.act input,.active{background:#cbebdf}input:focus{background:#ffd881;outline:2px solid #162f38;z-index:1}
+#clues button{text-align:left;display:block;width:100%;font-size:15px;border:none;border-radius:0;border-bottom:1px solid #c7ccc5;padding:9px 4px}
+h2{color:#09634d;margin:12px 0 4px}h2:first-child{margin-top:0}nav{margin-top:15px}nav button:first-child{background:#115648;color:white}footer{border-top:1px solid;padding:15px 0;font-size:14px}
+#message{font-weight:600;color:#115648}#hint{min-height:3.6em;margin:0;padding:10px;background:#e3e8df;font-size:15px}
+@media(max-width:730px){article{grid-template-columns:1fr;gap:12px}main{padding:12px}small{font-size:9px}article{margin:12px 0}}
+</style>
+<main><header><h1>Eight Across the News</h1><label>Edition <select id="day"></select></label></header>
+<article><section><div id="grid"></div><p id="hint"></p>
+<nav><button id="check">Check</button><button id="reset">Clear</button><button id="reveal">Reveal</button></nav>
+<p id="message" role="status">Choose a clue and type your answer.</p></section><section id="clues"></section></article>
+<footer><span>Click a crossing twice to switch direction. Use Backspace to edit.</span><b>Daily crossword / 8</b></footer></main>
+<script>
+const games=/*DATA*/[], $=id=>document.getElementById(id);
+let words, active, board, entries, buttons;
+const states=games.map(()=>({}));
+games.forEach((g,i)=>$('day').add(new Option(g.news_date,i)));
+function paint(w,point,focus=true){
+ active=w;
+ for(const [i,box] of Object.entries(entries))box.parentElement.classList.toggle('act',w.cells.includes(+i));
+ for(const k of words)buttons[k.id].classList.toggle('active',k===w);
+ $('hint').textContent=buttons[w.id].textContent;
+ if(focus)entries[point].focus();
+}
+function build(){
+ const g=games[+$('day').value];board=states[+$('day').value];entries={};buttons={};
+ words=g.words.map(w=>({...w,cells:[...w.answer].map((_,j)=>(w.row-1)*9+w.col-1+j*(w.direction==='down'?9:1))}));
+ $('grid').replaceChildren();$('clues').replaceChildren();$('message').textContent='Choose a clue and type your answer.';
+ g.grid.join('').split('').forEach((x,i)=>{
+  const cell=document.createElement('div');$('grid').append(cell);
+  if(x==='#')return;
+  const choices=words.filter(w=>w.cells.includes(i)),start=choices.find(w=>w.cells[0]===i);
+  const field=entries[i]=document.createElement('input');field.autocomplete='off';field.value=board[i]||'';
+  field.setAttribute('aria-label','Row '+(Math.floor(i/9)+1)+' column '+(i%9+1));cell.append(field);
+  if(start){const num=document.createElement('small');num.textContent=start.id.slice(0,-1);cell.append(num)}
+  field.onfocus=()=>{if(!choices.includes(active))paint(choices[0],i,false);field.select()};
+  field.onclick=()=>{if(field.dataset.last==='yes'&&choices.length>1)paint(choices.find(w=>w!==active),i,false);field.dataset.last='yes';field.select()};
+  field.onblur=()=>{field.dataset.last=''};
+  field.oninput=()=>{
+   board[i]=field.value=field.value.toUpperCase().replace(/[^A-Z]/g,'').slice(-1);
+   $('message').textContent='';
+   const next=active.cells[active.cells.indexOf(i)+1];if(field.value&&next!==undefined)entries[next].focus()
+  };
+  field.onkeydown=e=>{
+   if(e.key==='Backspace'&&!field.value){e.preventDefault();const prev=active.cells[active.cells.indexOf(i)-1];if(prev!==undefined){entries[prev].focus();entries[prev].value=board[prev]=''}}
+  };
+ });
+ for(const dir of ['across','down']){
+  let h=document.createElement('h2');h.textContent=dir;$('clues').append(h);
+  for(const w of words.filter(w=>w.direction===dir)){
+   const button=buttons[w.id]=document.createElement('button');button.textContent=w.id+'   '+w.clue+' ('+w.cells.length+')';
+   button.onclick=()=>paint(w,w.cells.find(i=>!board[i])??w.cells[0]);$('clues').append(button)
+  }
+ }
+ paint(words[0],words[0].cells[0],false)
+}
+$('day').onchange=build;
+$('check').onclick=()=>{let n=words.filter(w=>w.cells.map(i=>board[i]).join('')===w.answer).length;$('message').textContent=n+' of 8 correct'+(n===8?' — edition complete!':'')};
+$('reset').onclick=()=>{if(confirm('Clear this edition?')){states[+$('day').value]={};build()}};
+$('reveal').onclick=()=>{if(confirm('Show every answer for this edition?')){for(let w of words)w.cells.forEach((p,j)=>entries[p].value=board[p]=w.answer[j]);$('message').textContent='Answers revealed.'}};
+build()
+</script></html>

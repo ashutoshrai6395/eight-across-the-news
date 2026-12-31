@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "control-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#####S##J",
+    "####LANKA",
+    "##P##B##N",
+    "##L##H##U",
+    "#TANWAR#A",
+    "##Y###B#R",
+    "#SECURITY",
+    "##R######",
+    "DISNEY###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SABHA",
+      "clue": "The Rajya ___ returned the measures to the lower house",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Parliament passes three amended GST Bills to benefit MSMEs and consumers",
+        "url": "https://newsonair.gov.in/parliament-passes-three-amended-gst-bills-to-benefit-msmes-and-consumers/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "JANUARY",
+      "clue": "The crime comedy arrives on Prime Video on ___ 8",
+      "topic": "entertainment",
+      "source": {
+        "title": "Baawri trailer out: Taapsee Pannu and Sakshi Tanwar play an unusual saas-bahu cop duo in this Prime Video release",
+        "url": "https://www.moneycontrol.com/entertainment/baawri-trailer-out-taapsee-pannu-and-sakshi-tanwar-play-an-unusual-saas-bahu-cop-duo-in-this-prime-video-release-article-14112335.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "LANKA",
+      "clue": "The hosts beat Sri ___ in all three T20 matches",
+      "topic": "sports",
+      "source": {
+        "title": "Gautam Gambhir Serves Puri-Sabzi And Halwa At Bhandara Outside Delhi Home After India's Sri Lanka Win",
+        "url": "https://www.outlookindia.com/sports/cricket/gautam-gambhir-serves-food-at-bhandara-outside-delhi-home-video",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "PLAYERS",
+      "clue": "The previous edition brought over 2000 ___ to Samarkand",
+      "topic": "sports",
+      "source": {
+        "title": "Kazakhstan's capital Astana announced as 2030 Chess Olympiad host",
+        "url": "https://indianexpress.com/article/sports/chess/2030-chess-olympiad-host-announced-kazakhstan-astana-11024315/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "TANWAR",
+      "clue": "Baawri trailer pairs Taapsee Pannu and Sakshi ___ as cops",
+      "topic": "entertainment",
+      "source": {
+        "title": "Baawri trailer out: Taapsee Pannu and Sakshi Tanwar play an unusual saas-bahu cop duo in this Prime Video release",
+        "url": "https://www.moneycontrol.com/entertainment/baawri-trailer-out-taapsee-pannu-and-sakshi-tanwar-play-an-unusual-saas-bahu-cop-duo-in-this-prime-video-release-article-14112335.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "RBI",
+      "clue": "India teams up with ___ against cyber threats",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Govt and RBI are working together to address emerging cyber threats: FM Sitharaman",
+        "url": "https://newsonair.gov.in/govt-and-rbi-are-working-together-to-address-emerging-cyber-threats-fm-sitharaman/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "SECURITY",
+      "clue": "Officials discussed a common template with ___ experts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Govt and RBI are working together to address emerging cyber threats: FM Sitharaman",
+        "url": "https://newsonair.gov.in/govt-and-rbi-are-working-together-to-address-emerging-cyber-threats-fm-sitharaman/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "DISNEY",
+      "clue": "___ approached the composer for an original song",
+      "topic": "entertainment",
+      "source": {
+        "title": "Exclusive: Shashwat Sachdev on bringing Indian sounds to Avengers: Doomsday anthem 'Vailiyaan De Sardar', says 'I wanted to own what our language represents’",
+        "url": "https://www.moneycontrol.com/entertainment/exclusive-shashwat-sachdev-on-bringing-indian-sounds-to-avengers-doomsday-anthem-vailiyaan-de-sardar-says-i-wanted-to-own-what-our-language-represents-article-14112356.html",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "TANWAR"
+        },
+        {
+          "word": "4D",
+          "guess": "PLAYERS"
+        },
+        {
+          "word": "6D",
+          "guess": "RBI"
+        },
+        {
+          "word": "3A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "1D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "2D",
+          "guess": "NATIONS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "TANWAR"
+        },
+        {
+          "word": "6D",
+          "guess": "RBI"
+        },
+        {
+          "word": "2D",
+          "guess": "JANUARY"
+        },
+        {
+          "word": "8A",
+          "guess": "DISNEY"
+        },
+        {
+          "word": "3A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "TANWAR"
+        },
+        {
+          "word": "1D",
+          "guess": "SABHA"
+        },
+        {
+          "word": "6D",
+          "guess": "RBI"
+        },
+        {
+          "word": "7A",
+          "guess": "SECURITY"
+        },
+        {
+          "word": "3A",
+          "guess": "TALKS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

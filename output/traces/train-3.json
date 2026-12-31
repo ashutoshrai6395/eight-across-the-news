@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-25",
+  "grid": [
+    "###CHOPRA",
+    "######O##",
+    "#KAPOOR#C",
+    "#I#A##T#H",
+    "#N#TIWARI",
+    "#G#H##L#N",
+    "###A####A",
+    "#SINGH###",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "CHOPRA",
+      "clue": "The spinner spoke to former opener Aakash ___",
+      "topic": "sports",
+      "source": {
+        "title": "Piyush Chawla Reveals Why Becoming A Child Prodigy Can Be A Curse",
+        "url": "https://www.outlookindia.com/sports/cricket/piyush-chawla-child-prodigy-early-debut-career-revelation",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "PORTAL",
+      "clue": "One Pensioner One ___ brings pension services together",
+      "topic": "current_affairs",
+      "source": {
+        "title": "One Pensioner, One Portal integrates pension-related services on unified digital platform, says Union Minister Jitendra Singh",
+        "url": "https://newsonair.gov.in/one-pensioner-one-portal-integrates-pension-related-services-on-unified-digital-platform-says-union-minister-jitendra-singh/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "KAPOOR",
+      "clue": "Ranbir ___ film Ramayana heads to Japan in January",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranbir Kapoor's Ramayana to release in Japan on January 29, 2027; makers unveil new Japanese promo",
+        "url": "https://www.moneycontrol.com/entertainment/ranbir-kapoor-s-ramayana-to-release-in-japan-on-january-29-2027-makers-unveil-new-japanese-promo-article-14111413.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "KING",
+      "clue": "His comments followed the release of ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Aditya Dhar turns unknowns into stars’: Ram Gopal Varma’s veiled dig a day after King’s release",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/aditya-dhar-turns-unknowns-into-stars-ram-gopal-varmas-veiled-dig-a-day-after-kings-release-11020691/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "PATHAN",
+      "clue": "Irfan ___ quizzes Ajit Agarkar about team selection",
+      "topic": "sports",
+      "source": {
+        "title": "Irfan Pathan Reminds Ajit Agarkar Of Tough India Selection Job, Gets Unexpected Reply",
+        "url": "https://www.outlookindia.com/sports/cricket/irfan-pathan-ajit-agarkar-exchange-india-vs-sri-lanka-2nd-t20i",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "CHINA",
+      "clue": "Trump backs tighter limits on chip exports to ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US President Trump says he will sign legislation tightening restrictions on exports of advanced American computer chips to China",
+        "url": "https://newsonair.gov.in/us-president-to-sign-legislation-tightening-restrictions-on-exports-of-advanced-american-computer-chips-to-china/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "TIWARI",
+      "clue": "Nitesh ___ directed the film that opened in India in November",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranbir Kapoor's Ramayana to release in Japan on January 29, 2027; makers unveil new Japanese promo",
+        "url": "https://www.moneycontrol.com/entertainment/ranbir-kapoor-s-ramayana-to-release-in-japan-on-january-29-2027-makers-unveil-new-japanese-promo-article-14111413.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "SINGH",
+      "clue": "Minister Jitendra ___ announced the plan in Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "One Pensioner, One Portal integrates pension-related services on unified digital platform, says Union Minister Jitendra Singh",
+        "url": "https://newsonair.gov.in/one-pensioner-one-portal-integrates-pension-related-services-on-unified-digital-platform-says-union-minister-jitendra-singh/",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PORTAL"
+        },
+        {
+          "word": "3A",
+          "guess": "KAPOOR"
+        },
+        {
+          "word": "4D",
+          "guess": "PATHAN"
+        },
+        {
+          "word": "1A",
+          "guess": "CHOPRA"
+        },
+        {
+          "word": "5D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "7A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "TIWARI"
+        },
+        {
+          "word": "2D",
+          "guess": "PORTAL"
+        },
+        {
+          "word": "3A",
+          "guess": "KAPOOR"
+        },
+        {
+          "word": "4D",
+          "guess": "PATHAN"
+        },
+        {
+          "word": "5D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "4D",
+          "guess": "PATHAN"
+        },
+        {
+          "word": "3A",
+          "guess": "KAPOOR"
+        },
+        {
+          "word": "2D",
+          "guess": "PORTAL"
+        },
+        {
+          "word": "5D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

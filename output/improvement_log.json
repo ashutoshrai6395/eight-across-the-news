@@ -1,0 +1,208 @@
+[
+  {
+    "round": 1,
+    "date": "2026-12-23",
+    "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "cumulative_solves": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "weakest": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+    ],
+    "actual_detail_split": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "evidence": {
+      "headline": {
+        "hits": 6,
+        "attempted": 6,
+        "posterior": 0.96
+      },
+      "specialist": {
+        "hits": 6,
+        "attempted": 6,
+        "posterior": 0.96
+      },
+      "visitor": {
+        "hits": 0,
+        "attempted": 11,
+        "posterior": 0.1333
+      }
+    },
+    "change": "Headline slots 2 -> 4. Balance 4 details across topics. Prefer extra exposure for the lowest cumulative score when layouts allow."
+  },
+  {
+    "round": 2,
+    "date": "2026-12-24",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "cumulative_solves": {
+      "sports_fan": 10,
+      "entertainment_fan": 9,
+      "current_affairs_fan": 9
+    },
+    "weakest": [
+      "entertainment_fan",
+      "current_affairs_fan"
+    ],
+    "actual_detail_split": {
+      "sports": 2,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "evidence": {
+      "headline": {
+        "hits": 12,
+        "attempted": 12,
+        "posterior": 0.9818
+      },
+      "specialist": {
+        "hits": 4,
+        "attempted": 4,
+        "posterior": 0.9714
+      },
+      "visitor": {
+        "hits": 0,
+        "attempted": 8,
+        "posterior": 0.087
+      }
+    },
+    "change": "Headline slots 4 -> 4. Balance 4 details across topics. Prefer extra exposure for the lowest cumulative score when layouts allow."
+  },
+  {
+    "round": 3,
+    "date": "2026-12-25",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "cumulative_solves": {
+      "sports_fan": 15,
+      "entertainment_fan": 15,
+      "current_affairs_fan": 14
+    },
+    "weakest": [
+      "current_affairs_fan"
+    ],
+    "actual_detail_split": {
+      "sports": 1,
+      "entertainment": 2,
+      "current_affairs": 1
+    },
+    "evidence": {
+      "headline": {
+        "hits": 12,
+        "attempted": 12,
+        "posterior": 0.9882
+      },
+      "specialist": {
+        "hits": 4,
+        "attempted": 4,
+        "posterior": 0.9778
+      },
+      "visitor": {
+        "hits": 0,
+        "attempted": 8,
+        "posterior": 0.0645
+      }
+    },
+    "change": "Headline slots 4 -> 4. Balance 4 details across topics. Prefer extra exposure for the lowest cumulative score when layouts allow."
+  },
+  {
+    "round": 4,
+    "date": "2026-12-26",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "cumulative_solves": {
+      "sports_fan": 20,
+      "entertainment_fan": 20,
+      "current_affairs_fan": 20
+    },
+    "weakest": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+    ],
+    "actual_detail_split": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "evidence": {
+      "headline": {
+        "hits": 12,
+        "attempted": 12,
+        "posterior": 0.9913
+      },
+      "specialist": {
+        "hits": 4,
+        "attempted": 4,
+        "posterior": 0.9818
+      },
+      "visitor": {
+        "hits": 0,
+        "attempted": 8,
+        "posterior": 0.0513
+      }
+    },
+    "change": "Headline slots 4 -> 4. Balance 4 details across topics. Prefer extra exposure for the lowest cumulative score when layouts allow."
+  },
+  {
+    "round": 5,
+    "date": "2026-12-27",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "cumulative_solves": {
+      "sports_fan": 26,
+      "entertainment_fan": 25,
+      "current_affairs_fan": 25
+    },
+    "weakest": [
+      "entertainment_fan",
+      "current_affairs_fan"
+    ],
+    "actual_detail_split": {
+      "sports": 2,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "evidence": {
+      "headline": {
+        "hits": 12,
+        "attempted": 12,
+        "posterior": 0.9931
+      },
+      "specialist": {
+        "hits": 4,
+        "attempted": 4,
+        "posterior": 0.9846
+      },
+      "visitor": {
+        "hits": 0,
+        "attempted": 8,
+        "posterior": 0.0426
+      }
+    },
+    "change": "Headline slots 4 -> 4. Balance 4 details across topics. Prefer extra exposure for the lowest cumulative score when layouts allow."
+  }
+]

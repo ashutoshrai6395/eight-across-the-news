@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "control-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "####B####",
+    "##ARCHERY",
+    "####C####",
+    "#SHEIKH##",
+    "##O##H##W",
+    "##O#TAGDE",
+    "MODI#N##S",
+    "##A#####T",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BCCI",
+      "clue": "The ___ has yet to confirm the proposed January date",
+      "topic": "sports",
+      "source": {
+        "title": "PM Narendra Modi To Inaugurate Varanasi Cricket Stadium? Here's What We Know",
+        "url": "https://www.outlookindia.com/sports/cricket/pm-narendra-modi-varanasi-cricket-stadium-inauguration-january-2027-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "ARCHERY",
+      "clue": "The birthday photo shows the actor trying ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Akshay Kumar says he ‘hit a jackpot’ with Twinkle Khanna as wife in romantic post for her 53rd birthday",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/akshay-kumar-says-he-hit-a-jackpot-with-twinkle-khanna-as-wife-in-romantic-post-for-her-53rd-birthday-101798528230407.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "SHEIKH",
+      "clue": "Bangladesh denies entry to former premier ___ Hasina",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bangladesh government refuses to allow former PM Sheikh Hasina to enter the country",
+        "url": "https://newsonair.gov.in/bangladesh-government-refuses-to-allow-former-pm-sheikh-hasina-to-enter-the-country/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "HOODA",
+      "clue": "Deepender ___ argued for extending penalties to training centres",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lok Sabha takes up National Anti-Doping (Amendment) Bill, 2026 for consideration and passage",
+        "url": "https://newsonair.gov.in/lok-sabha-takes-up-national-anti-doping-amendment-bill-2026-for-consideration-and-passage/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "KHAN",
+      "clue": "He also has a part in the upcoming Salman ___ film Monster",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20 fame Qazi Touqeer returns to music with I Am A Rockstar Baby; track now streaming on Spotify",
+        "url": "https://www.moneycontrol.com/entertainment/bigg-boss-20-fame-qazi-touqeer-returns-to-music-with-i-am-a-rockstar-baby-track-now-streaming-on-spotify-article-14113328.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "WEST",
+      "clue": "Her attempted return stalled at the border in ___ Bengal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bangladesh government refuses to allow former PM Sheikh Hasina to enter the country",
+        "url": "https://newsonair.gov.in/bangladesh-government-refuses-to-allow-former-pm-sheikh-hasina-to-enter-the-country/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "TAGDE",
+      "clue": "Anaadi ___ will serve as deputy in the 15-player squad",
+      "topic": "sports",
+      "source": {
+        "title": "Bhavika Ahire To Lead India U19 Women's Squad Against South Africa In January 9",
+        "url": "https://www.outlookindia.com/sports/cricket/india-u19-womens-squad-south-africa-t20-series-bhavika-ahire-captain-world-cup-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "MODI",
+      "clue": "___ tipped to open new Varanasi cricket stadium",
+      "topic": "sports",
+      "source": {
+        "title": "PM Narendra Modi To Inaugurate Varanasi Cricket Stadium? Here's What We Know",
+        "url": "https://www.outlookindia.com/sports/cricket/pm-narendra-modi-varanasi-cricket-stadium-inauguration-january-2027-report",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "TAGDE"
+        },
+        {
+          "word": "1D",
+          "guess": "BCCI"
+        },
+        {
+          "word": "3A",
+          "guess": "SHEIKH"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "3A",
+          "guess": "SHEIKH"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2A",
+          "guess": "ARCHERY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "WEST"
+        },
+        {
+          "word": "4D",
+          "guess": "HOODA"
+        },
+        {
+          "word": "3A",
+          "guess": "SHEIKH"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1D",
+          "guess": "QAZI"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

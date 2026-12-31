@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "control-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#MINISTER",
+    "#####W##U",
+    "#WRITER#S",
+    "##E##L##S",
+    "MITTAL##I",
+    "##U#####A",
+    "#FRANCE##",
+    "##N######",
+    "HUSSAIN##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "MINISTER",
+      "clue": "___ Scindia put the 5G subscriber count at 50 crore",
+      "topic": "current_affairs",
+      "source": {
+        "title": "4G connectivity reaches 99% of villages across India: Communications Minister",
+        "url": "https://newsonair.gov.in/4g-connectivity-reaches-99-of-villages-across-india-communications-minister/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SWELL",
+      "clue": "Eight illegal deliveries helped ___ the tally against Hamirpur",
+      "topic": "sports",
+      "source": {
+        "title": "66 Runs In One Over! Himachal's Namhey Mittal Stuns With Explosive U14 Batting Feat",
+        "url": "https://www.outlookindia.com/sports/cricket/namhey-mittal-66-runs-single-over-solan-vs-hamirpur-himachal-hpca-under-14-inter-district-tournament",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "RUSSIA",
+      "clue": "China and ___ also condemned the military action",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK, France refuse to back US military action against Cuba",
+        "url": "https://newsonair.gov.in/uk-france-refuse-to-back-us-military-action-against-cuba/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "WRITER",
+      "clue": "___ Sadiq Saleem shared footage of the party",
+      "topic": "entertainment",
+      "source": {
+        "title": "Neetu Kapoor, Humayun Saeed enjoy Rahat Fateh Ali Khan performance in Dubai: ‘Sublime’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/neetu-kapoor-humayun-saeed-enjoy-rahat-fateh-ali-khan-performance-in-dubai-11026548/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "RETURNS",
+      "clue": "The pair last appeared together in Tanu Weds Manu ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kangana Ranaut, R. Madhavan's Circle locks January 2027 release date, first poster unveiled",
+        "url": "https://www.moneycontrol.com/entertainment/kangana-ranaut-r-madhavan-s-circle-locks-january-2027-release-date-first-poster-unveiled-article-14113634.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "MITTAL",
+      "clue": "Namhey ___ hits 66 in one over in Himachal youth cricket",
+      "topic": "sports",
+      "source": {
+        "title": "66 Runs In One Over! Himachal's Namhey Mittal Stuns With Explosive U14 Batting Feat",
+        "url": "https://www.outlookindia.com/sports/cricket/namhey-mittal-66-runs-single-over-solan-vs-hamirpur-himachal-hpca-under-14-inter-district-tournament",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "FRANCE",
+      "clue": "Britain and ___ decline to back US strikes on Cuba",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK, France refuse to back US military action against Cuba",
+        "url": "https://newsonair.gov.in/uk-france-refuse-to-back-us-military-action-against-cuba/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "HUSSAIN",
+      "clue": "Nasser ___ and Kerry O'Keeffe surprised the broadcast host",
+      "topic": "sports",
+      "source": {
+        "title": "Vaibhav Sooryavanshi In Test Cricket! Former England Captain Picks Uncapped Indian In Most Entertaining Red-Ball XI",
+        "url": "https://www.outlookindia.com/sports/cricket/vaibhav-sooryavanshi-nasser-hussain-kerry-okeeffe-bums-on-seats-test-xi-2026",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "2D",
+          "guess": "SWELL"
+        },
+        {
+          "word": "6A",
+          "guess": "MITTAL"
+        },
+        {
+          "word": "8A",
+          "guess": "HUSSAIN"
+        },
+        {
+          "word": "3D",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "4A",
+          "guess": "NASSER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "6A",
+          "guess": "MITTAL"
+        },
+        {
+          "word": "5D",
+          "guess": "RETURNS"
+        },
+        {
+          "word": "4A",
+          "guess": "WRITER"
+        },
+        {
+          "word": "3D",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "3D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "6A",
+          "guess": "MITTAL"
+        },
+        {
+          "word": "1A",
+          "guess": "MINISTER"
+        },
+        {
+          "word": "8A",
+          "guess": "BRITAIN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

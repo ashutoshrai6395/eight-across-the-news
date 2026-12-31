@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-24",
+  "grid": [
+    "B##S#####",
+    "ARRIVED##",
+    "R##P##R##",
+    "A#VARMA#N",
+    "B##A##GST",
+    "A##R##O#R",
+    "T#EASING#",
+    "I########",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BARABATI",
+      "clue": "A priest blessed the ground at ___ Stadium",
+      "topic": "sports",
+      "source": {
+        "title": "Pitch Puja In Cuttack, Barabati Stadium Gets Divine Blessings Ahead Of India vs Sri Lanka 2nd T20I Clash - WATCH",
+        "url": "https://www.outlookindia.com/sports/cricket/watch-barabati-stadium-holds-special-pitch-puja-ahead-of-india-vs-sri-lanka-2nd-t20i",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SIPAARA",
+      "clue": "Arbaaz and Sshura show daughter ___ to fans",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arbaaz Khan-Sshura Khan reveal daughter Sipaara’s face; brother Arhaan reacts: ‘Smallieee’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/arbaaz-khan-sshura-khan-reveal-daughter-sipaaras-face-brother-arhaan-reacts-smallieee-11019310/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "ARRIVED",
+      "clue": "The batter ___ in Cuttack with 97 to his name",
+      "topic": "sports",
+      "source": {
+        "title": "Tilak Varma Enters India's 100 T20I Sixes Club In 2nd T20I Vs Sri Lanka",
+        "url": "https://www.outlookindia.com/sports/cricket/tilak-varma-100-t20i-sixes-seventh-indian-batter-ind-vs-sl-2nd-t20i-cuttack",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "DRAGON",
+      "clue": "Anil Kapoor turns 70 as ___ team shares first look",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jr NTR wishes Anil Kapoor ‘happy 17th’ as he refuses to believe his Dragon co-star is 70; releases 1st look on his birthday",
+        "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/jr-ntr-wishes-anil-kapoor-happy-17th-as-he-refuses-to-believe-his-dragon-co-star-is-70-releases-1st-look-on-his-birthday-101798106956626-amp.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "VARMA",
+      "clue": "Tilak ___ reaches 100 sixes against Sri Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "Tilak Varma Enters India's 100 T20I Sixes Club In 2nd T20I Vs Sri Lanka",
+        "url": "https://www.outlookindia.com/sports/cricket/tilak-varma-100-t20i-sixes-seventh-indian-batter-ind-vs-sl-2nd-t20i-cuttack",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "NTR",
+      "clue": "His co-star ___ joked it was his 17th birthday",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jr NTR wishes Anil Kapoor ‘happy 17th’ as he refuses to believe his Dragon co-star is 70; releases 1st look on his birthday",
+        "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/jr-ntr-wishes-anil-kapoor-happy-17th-as-he-refuses-to-believe-his-dragon-co-star-is-70-releases-1st-look-on-his-birthday-101798106956626-amp.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "GST",
+      "clue": "Lok Sabha passes three ___ bills for taxpayer relief",
+      "topic": "current_affairs",
+      "source": {
+        "title": "LS passes three GST amendment bills to provide greater relief to taxpayers",
+        "url": "https://newsonair.gov.in/gst-system-fulfilled-vision-of-one-nation-and-one-market-says-fm-sitharaman-in-ls/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "EASING",
+      "clue": "The finance minister credited the tax with ___ trade barriers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "LS passes three GST amendment bills to provide greater relief to taxpayers",
+        "url": "https://newsonair.gov.in/gst-system-fulfilled-vision-of-one-nation-and-one-market-says-fm-sitharaman-in-ls/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "DRAGON"
+        },
+        {
+          "word": "3A",
+          "guess": "ARRIVED"
+        },
+        {
+          "word": "7A",
+          "guess": "GST"
+        },
+        {
+          "word": "2D",
+          "guess": "SIPAARA"
+        },
+        {
+          "word": "5A",
+          "guess": "VARMA"
+        },
+        {
+          "word": "1D",
+          "guess": "BARABATI"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "DRAGON"
+        },
+        {
+          "word": "7A",
+          "guess": "GST"
+        },
+        {
+          "word": "6D",
+          "guess": "NTR"
+        },
+        {
+          "word": "5A",
+          "guess": "VARMA"
+        },
+        {
+          "word": "2D",
+          "guess": "SIPAARA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "DRAGON"
+        },
+        {
+          "word": "7A",
+          "guess": "GST"
+        },
+        {
+          "word": "8A",
+          "guess": "EASING"
+        },
+        {
+          "word": "2D",
+          "guess": "SIPAARA"
+        },
+        {
+          "word": "5A",
+          "guess": "VARMA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

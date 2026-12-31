@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-27",
+  "grid": [
+    "###SINGH#",
+    "##K#S####",
+    "##I#L####",
+    "SUNDAY#S#",
+    "R#G#N##H#",
+    "I###D##A#",
+    "#MONSTER#",
+    "#######M#",
+    "##PATHAAN"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "SINGH",
+      "clue": "Rajiv ___ links livestock to rural livelihoods",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Animal husbandry sector plays key role in rural livelihoods, women’s empowerment: Rajiv Ranjan Singh",
+        "url": "https://newsonair.gov.in/animal-husbandry-sector-plays-key-role-in-rural-livelihoods-womens-empowerment-rajiv-ranjan-singh/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ISLANDS",
+      "clue": "The vessel sails under the flag of the Comoros ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dominican Republic authorities seize 70,000 gallons of diesel from ship bound for Cuba",
+        "url": "https://newsonair.gov.in/dominican-republic-authorities-seize-70000-gallons-of-diesel-from-ship-bound-for-cuba/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "KING",
+      "clue": "___ crosses 130 crore in India after three days",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box office collection day 3: Shah Rukh Khan's film crosses Rs 130 crore in India, continues to trails behind Jawan and Pathaan",
+        "url": "https://www.moneycontrol.com/entertainment/king-box-office-collection-day-3-shah-rukh-khan-s-film-crosses-rs-130-crore-in-india-continues-to-trails-behind-jawan-and-pathaan-article-14111818.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SUNDAY",
+      "clue": "The match took place in Pune on ___",
+      "topic": "sports",
+      "source": {
+        "title": "Eight 250+ Totals! India Rewrite Men’s T20 History With 259/6 Carnage Vs Sri Lanka",
+        "url": "https://www.outlookindia.com/sports/cricket/india-record-eighth-250-plus-total-mens-t20-259-6-vs-sri-lanka-3rd-t20i-pune",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "SRI",
+      "clue": "India face ___ Lanka at the Maharashtra Cricket Association Stadium",
+      "topic": "sports",
+      "source": {
+        "title": "Abhishek Sharma Eyes Special T20I Record As India Gear Up For Sri Lanka Clash In Pune",
+        "url": "https://www.outlookindia.com/sports/cricket/abhishek-sharma-eyes-special-t20i-record-as-india-gear-up-for-sri-lanka-clash-in-pune-ind-vs-sl",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "SHARMA",
+      "clue": "Abhishek ___ eyes record in Pune finale",
+      "topic": "sports",
+      "source": {
+        "title": "Abhishek Sharma Eyes Special T20I Record As India Gear Up For Sri Lanka Clash In Pune",
+        "url": "https://www.outlookindia.com/sports/cricket/abhishek-sharma-eyes-special-t20i-record-as-india-gear-up-for-sri-lanka-clash-in-pune-ind-vs-sl",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "MONSTER",
+      "clue": "Salman Khan shares birthday cake with ___ team",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan cuts birthday cake with Monster makers; Nayanthara calls him her ‘favourite human’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-cuts-birthday-cake-with-monster-makers-nayanthara-favourite-human-11022879/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "PATHAAN",
+      "clue": "The film still trailed Jawan and ___ at the box office",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box office collection day 3: Shah Rukh Khan's film crosses Rs 130 crore in India, continues to trails behind Jawan and Pathaan",
+        "url": "https://www.moneycontrol.com/entertainment/king-box-office-collection-day-3-shah-rukh-khan-s-film-crosses-rs-130-crore-in-india-continues-to-trails-behind-jawan-and-pathaan-article-14111818.html",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "SRI"
+        },
+        {
+          "word": "6A",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "5D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "1A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "4A",
+          "guess": "SUNDAY"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "PATHAAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "6A",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "1A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "FINALE"
+        },
+        {
+          "word": "4D",
+          "guess": "AND"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "5D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "1A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "2D",
+          "guess": "ISLANDS"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

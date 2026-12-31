@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "####PRIME",
+    "######N#X",
+    "##G#A#D#P",
+    "#SAKSHI#E",
+    "##M#T#A#R",
+    "SABHA#N#T",
+    "##H#N###S",
+    "##I#A####",
+    "#SRI#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "PRIME",
+      "clue": "The crime comedy arrives on ___ Video on January 8",
+      "topic": "entertainment",
+      "source": {
+        "title": "Baawri trailer out: Taapsee Pannu and Sakshi Tanwar play an unusual saas-bahu cop duo in this Prime Video release",
+        "url": "https://www.moneycontrol.com/entertainment/baawri-trailer-out-taapsee-pannu-and-sakshi-tanwar-play-an-unusual-saas-bahu-cop-duo-in-this-prime-video-release-article-14112335.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "INDIAN",
+      "clue": "Shashwat Sachdev brings ___ sounds to Avengers campaign",
+      "topic": "entertainment",
+      "source": {
+        "title": "Exclusive: Shashwat Sachdev on bringing Indian sounds to Avengers: Doomsday anthem 'Vailiyaan De Sardar', says 'I wanted to own what our language represents’",
+        "url": "https://www.moneycontrol.com/entertainment/exclusive-shashwat-sachdev-on-bringing-indian-sounds-to-avengers-doomsday-anthem-vailiyaan-de-sardar-says-i-wanted-to-own-what-our-language-represents-article-14112356.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "EXPERTS",
+      "clue": "Officials discussed a common template with security ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Govt and RBI are working together to address emerging cyber threats: FM Sitharaman",
+        "url": "https://newsonair.gov.in/govt-and-rbi-are-working-together-to-address-emerging-cyber-threats-fm-sitharaman/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "GAMBHIR",
+      "clue": "Gautam ___ serves halwa outside Delhi home",
+      "topic": "sports",
+      "source": {
+        "title": "Gautam Gambhir Serves Puri-Sabzi And Halwa At Bhandara Outside Delhi Home After India's Sri Lanka Win",
+        "url": "https://www.outlookindia.com/sports/cricket/gautam-gambhir-serves-food-at-bhandara-outside-delhi-home-video",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "ASTANA",
+      "clue": "___ wins hosting rights for 2030 Chess Olympiad",
+      "topic": "sports",
+      "source": {
+        "title": "Kazakhstan's capital Astana announced as 2030 Chess Olympiad host",
+        "url": "https://indianexpress.com/article/sports/chess/2030-chess-olympiad-host-announced-kazakhstan-astana-11024315/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "SAKSHI",
+      "clue": "Baawri trailer pairs Taapsee Pannu and ___ Tanwar as cops",
+      "topic": "entertainment",
+      "source": {
+        "title": "Baawri trailer out: Taapsee Pannu and Sakshi Tanwar play an unusual saas-bahu cop duo in this Prime Video release",
+        "url": "https://www.moneycontrol.com/entertainment/baawri-trailer-out-taapsee-pannu-and-sakshi-tanwar-play-an-unusual-saas-bahu-cop-duo-in-this-prime-video-release-article-14112335.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SABHA",
+      "clue": "The Rajya ___ returned the measures to the lower house",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Parliament passes three amended GST Bills to benefit MSMEs and consumers",
+        "url": "https://newsonair.gov.in/parliament-passes-three-amended-gst-bills-to-benefit-msmes-and-consumers/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "SRI",
+      "clue": "The hosts beat ___ Lanka in all three T20 matches",
+      "topic": "sports",
+      "source": {
+        "title": "Gautam Gambhir Serves Puri-Sabzi And Halwa At Bhandara Outside Delhi Home After India's Sri Lanka Win",
+        "url": "https://www.outlookindia.com/sports/cricket/gautam-gambhir-serves-food-at-bhandara-outside-delhi-home-video",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SRI"
+        },
+        {
+          "word": "6A",
+          "guess": "SAKSHI"
+        },
+        {
+          "word": "2D",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "4D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "5D",
+          "guess": "ASTANA"
+        },
+        {
+          "word": "3D",
+          "guess": "AGAINST"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SAKSHI"
+        },
+        {
+          "word": "2D",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "1A",
+          "guess": "PRIME"
+        },
+        {
+          "word": "4D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "5D",
+          "guess": "ASTANA"
+        },
+        {
+          "word": "8A",
+          "guess": "ARE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SAKSHI"
+        },
+        {
+          "word": "2D",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "7A",
+          "guess": "SABHA"
+        },
+        {
+          "word": "4D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "5D",
+          "guess": "ASTANA"
+        },
+        {
+          "word": "3D",
+          "guess": "EXPERTS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
